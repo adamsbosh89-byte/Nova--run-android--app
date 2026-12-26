@@ -1,0 +1,114 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+@import "leaflet/dist/leaflet.css";
+
+@theme {
+  --font-display: "Barlow Condensed", "Cairo", sans-serif;
+  --font-sans: "Cairo", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-nova: #B8FF00;
+  --color-nova-dark: #9CE000;
+  --color-obsidian: #09090B;
+  --color-surface: #121216;
+  --color-elevated: #1A1A21;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    overscroll-behavior-y: contain;
+    overflow-x: hidden;
+  }
+
+  /* Tabular numbers across athletic readouts */
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.pb-safe {
+  padding-bottom: max(env(safe-area-inset-bottom, 0px), 0.5rem);
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(161, 161, 170, 0.25);
+  border-radius: 9999px;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.14);
+}
+
+/* Leaflet map container overrides to stay beneath sticky headers/modals */
+.leaflet-container {
+  z-index: 1;
+  font-family: var(--font-sans);
+  background: #09090B;
+}
+
+html:not(.dark) .leaflet-container {
+  background: #E4E4E7;
+}
+
+.leaflet-control-attribution {
+  font-size: 9px !important;
+  background: rgba(9, 9, 11, 0.65) !important;
+  color: rgba(250, 250, 250, 0.7) !important;
+}
+
+.leaflet-control-attribution a {
+  color: #B8FF00 !important;
+}
+
+html:not(.dark) .leaflet-control-attribution {
+  background: rgba(255, 255, 255, 0.85) !important;
+  color: rgba(24, 24, 27, 0.7) !important;
+}
+
+html:not(.dark) .leaflet-control-attribution a {
+  color: #4D7C0F !important;
+}
+
+/* Custom range slider for audio player */
+input[type="range"].nova-range {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type="range"].nova-range::-webkit-slider-runnable-track {
+  height: 4px;
+  border-radius: 9999px;
+  background: rgba(161, 161, 170, 0.35);
+}
+
+input[type="range"].nova-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 9999px;
+  background: #B8FF00;
+  border: 2px solid #09090B;
+  margin-top: -5px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
+}

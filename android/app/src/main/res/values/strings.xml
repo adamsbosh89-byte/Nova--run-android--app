@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NOVA RUN</string>
+    <string name="tracking_channel_name">Workout GPS Tracking</string>
+    <string name="tracking_channel_desc">Persistent notification while recording walk or run GPS route and steps.</string>
+    <string name="music_channel_name">NOVA MUSIC Playback</string>
+    <string name="music_channel_desc">Controls local audio playback from lock screen and notifications.</string>
+    <string name="notif_tracking_walk">Tracking Walk</string>
+    <string name="notif_tracking_run">Tracking Run</string>
+    <string name="notif_paused">Paused</string>
+    <string name="notif_pause">Pause</string>
+    <string name="notif_resume">Resume</string>
+    <string name="notif_stop">Finish</string>
+</resources>

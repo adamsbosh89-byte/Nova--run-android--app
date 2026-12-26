@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NOVA RUN</string>
+    <string name="tracking_channel_name">تتبع GPS للنشاط</string>
+    <string name="tracking_channel_desc">تنبيه دائم أثناء تسجيل مسار المشي أو الجري وحساب الخطوات.</string>
+    <string name="music_channel_name">تشغيل NOVA MUSIC</string>
+    <string name="music_channel_desc">التحكم بالموسيقى المحلية من الإشعارات وشاشة القفل.</string>
+    <string name="notif_tracking_walk">جاري تتبع المشي</string>
+    <string name="notif_tracking_run">جاري تتبع الجري</string>
+    <string name="notif_paused">متوقف مؤقتاً</string>
+    <string name="notif_pause">إيقاف مؤقت</string>
+    <string name="notif_resume">متابعة</string>
+    <string name="notif_stop">إنهاء</string>
+</resources>

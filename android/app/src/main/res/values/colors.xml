@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="nova_obsidian">#09090B</color>
+    <color name="nova_surface">#121216</color>
+    <color name="nova_neon">#B8FF00</color>
+    <color name="nova_white">#FAFAFA</color>
+    <color name="ic_launcher_background">#09090B</color>
+</resources>

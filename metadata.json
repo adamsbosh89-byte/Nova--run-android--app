@@ -1,0 +1,6 @@
+{
+  "name": "NOVA RUN",
+  "description": "Mobile-first GPS walking and running tracker with real-time maps, step counting, KM splits, personal records, challenges, and local offline music playback.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
