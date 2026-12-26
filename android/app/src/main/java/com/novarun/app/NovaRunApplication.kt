@@ -7,11 +7,11 @@ import android.os.Build
 import com.novarun.app.data.db.NovaDatabase
 import com.novarun.app.data.prefs.SettingsRepository
 import com.novarun.app.data.repo.WorkoutRepository
+import com.novarun.app.ui.components.OsmMapConfig
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.launch
-import org.osmdroid.config.Configuration
 
 class NovaRunApplication : Application() {
     val database by lazy { NovaDatabase.getInstance(this) }
@@ -21,7 +21,7 @@ class NovaRunApplication : Application() {
 
     override fun onCreate() {
         super.onCreate()
-        Configuration.getInstance().userAgentValue = packageName
+        OsmMapConfig.ensureInitialized(this)
         createNotificationChannels()
         appScope.launch {
             workoutRepository.ensureDefaultChallenges()

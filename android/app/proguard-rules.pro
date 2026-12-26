@@ -22,5 +22,8 @@
 -dontwarn org.checkerframework.**
 -keep class androidx.media3.session.** { *; }
 -keep class androidx.media3.common.** { *; }
+-keep class org.osmdroid.config.** { *; }
+-keep class org.osmdroid.tileprovider.** { *; }
+-keep class org.osmdroid.views.** { *; }
 -keep class org.osmdroid.util.GeoPoint { *; }
 -keep class com.google.android.gms.location.** { *; }
